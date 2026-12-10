@@ -16,13 +16,13 @@
     "test": "tsx ./scripts/test.js"
   },
   "devDependencies": {
-    "@eslint/json": "2.1.1",
+    "@eslint/json": "2.1.2",
     "@taiyme/eslint-config": "1.0.1",
     "@types/node": "26.6.11",
-    "@typescript-eslint/parser": "8.74.0",
+    "@typescript-eslint/parser": "8.75.0",
     "eslint": "9.39.5",
     "eslint-config-flat-gitignore": "2.4.0",
-    "globals": "17.14.0",
+    "globals": "17.15.0",
     "jiti": "2.7.0",
     "tsx": "4.23.15",
     "typescript": "6.0.3"
