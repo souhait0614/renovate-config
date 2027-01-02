@@ -1,3 +1,7 @@
 saveExact: true
 allowBuilds:
   esbuild: true
+
+overrides:
+  eslint-plugin-unused-imports: 4.4.1
+  typescript-eslint: 8.79.0
